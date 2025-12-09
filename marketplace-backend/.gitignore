@@ -1,0 +1,7 @@
+# Node modules cache
+node_modules
+.env
+.env*
+!.env*.template
+dist
+integracao-banco-inter
