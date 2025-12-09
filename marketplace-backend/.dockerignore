@@ -1,0 +1,14 @@
+# Environment file
+.env.*.template
+
+# Node modules cache
+node_modules
+
+# Docker-related directories and files
+docker
+!docker/entrypoint.sh
+.dockerignore
+
+#Git-related directories an files
+.git
+.gitignore
